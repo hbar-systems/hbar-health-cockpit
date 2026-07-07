@@ -14,7 +14,7 @@
 dialect: brain-app/v1
 id: hbar-health-cockpit
 name: Start
-version: 0.1.0
+version: 0.2.0
 description: Praxis-Cockpit — Einstieg und Überblick über die Werkzeuge der hbar.health Praxis-KI. Alles läuft lokal; keine Patientendaten verlassen die Praxis.
 license: AGPL-3.0
 
